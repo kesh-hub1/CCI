@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix CCi",
+  "description": "Child-friendly Igbo language learning videos for ages 1–16 with an interactive voice-based AI tutor grounded in each lesson.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

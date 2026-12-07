@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: crypto-cloud-investments
+    runtime: node
+    plan: starter
+    numInstances: 1
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    disk:
+      name: cci-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: NODE_ENV
+        value: production
+      - key: CCI_DATA_DIR
+        value: /var/data
